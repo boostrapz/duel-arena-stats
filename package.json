@@ -1,0 +1,30 @@
+{
+  "name": "duel-arena-stats",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "index": "node scripts/indexer.js",
+    "index-proxies": "node scripts/indexer-proxies.js",
+    "index-rewards": "node scripts/index-rewards-proxies.js",
+    "sync": "node scripts/sync-daemon.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "ethers": "^6.9.0",
+    "https-proxy-agent": "^7.0.6",
+    "lucide-react": "^0.263.1",
+    "next": "^14.0.0",
+    "node-fetch": "^2.7.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.17",
+    "postcss": "8.4.33",
+    "tailwindcss": "3.4.1"
+  }
+}
